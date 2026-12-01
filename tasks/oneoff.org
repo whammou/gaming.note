@@ -7,3 +7,10 @@
 * PEND Learn Chess Notion :CHESS:
 - *OBJECTIVE:* Learn chess SAN notion
 - *Reference:* [[https://www.chess.com/terms/chess-notation][Chess SAN notion @Chess.com]]
+* TODO Test-run Lossless Scaling :@Performance:
+SCHEDULED: <2026-12-01 Tue 21:00-23:00>
+:PROPERTIES:
+:ID: 881c6dca-2ef8-4ec6-b1d9-3ec49391821f
+:END:
+- *OBJECTIVE:*  Download and run test lossless scaling
+- *Reference:*   [[https://steamonfire.com/games/lossless-scaling-p16/][Lossless Scaling (V3.2.2) @Steamonfire]]
