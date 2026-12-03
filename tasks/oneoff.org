@@ -8,7 +8,7 @@
 - *OBJECTIVE:* Learn chess SAN notion
 - *Reference:* [[https://www.chess.com/terms/chess-notation][Chess SAN notion @Chess.com]]
 * TODO Test-run Lossless Scaling :@Performance:
-SCHEDULED: <2026-12-01 Tue 21:00-23:00>
+SCHEDULED: <2026-12-04 Fri>
 :PROPERTIES:
 :ID: 881c6dca-2ef8-4ec6-b1d9-3ec49391821f
 :END:
