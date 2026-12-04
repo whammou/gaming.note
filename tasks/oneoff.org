@@ -7,10 +7,18 @@
 * PEND Learn Chess Notion :CHESS:
 - *OBJECTIVE:* Learn chess SAN notion
 - *Reference:* [[https://www.chess.com/terms/chess-notation][Chess SAN notion @Chess.com]]
-* TODO Test-run Lossless Scaling :@Performance:
-SCHEDULED: <2026-12-04 Fri>
+* DONE Test-run Lossless Scaling :@Performance:
+SCHEDULED: <2026-12-04 Fri> CLOSED: [2026-12-04 Fri 14:12]
 :PROPERTIES:
 :ID: 881c6dca-2ef8-4ec6-b1d9-3ec49391821f
 :END:
+#+name:LOGBOOK
+#+html:<details>
+#+html:<summary>LOGBOOK</summary>
+:LOGBOOK:
+- Note taken on [2026-12-04 Fri 14:15] \\
+  Currently using driver-level scaler (AMD framegen + FSR upscale)
+:END:
+#+html:</details>
 - *OBJECTIVE:*  Download and run test lossless scaling
 - *Reference:*   [[https://steamonfire.com/games/lossless-scaling-p16/][Lossless Scaling (V3.2.2) @Steamonfire]]
