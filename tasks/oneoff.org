@@ -22,3 +22,9 @@ SCHEDULED: <2026-12-04 Fri> CLOSED: [2026-12-04 Fri 14:12]
 #+html:</details>
 - *OBJECTIVE:*  Download and run test lossless scaling
 - *Reference:*   [[https://steamonfire.com/games/lossless-scaling-p16/][Lossless Scaling (V3.2.2) @Steamonfire]]
+* TODO Get Steam Controller :@Reminder:
+SCHEDULED: <2026-12-05 Sat 22:00>
+:PROPERTIES:
+:ID: 2cbbec87-eaee-47f6-96eb-c2f8691b08ff
+:END:
+- *OBJECTIVE:*  Get steam controller
