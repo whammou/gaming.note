@@ -1,4 +1,11 @@
 #+TODO: TODO(t) (e) DOIN(d) PROG(g) PEND(p) OUTL(o) EXPL(x) FDBK(b) WAIT(w) NEXT(n) IDEA(i) | ABRT(a) PRTL(r) RVIW(v) DONE(f)
 #+OPTIONS: todo:t tags:nil tasks:t ^:nil toc:nil
 #+FILETAGS: :topGaming:typTask:catPlanned:
-
+* TODO Organize Practice Schedule :subValorant@Practice:
+SCHEDULED: <2026-12-09 Wed>
+:PROPERTIES:
+:ID: bb3ef5d9-83fb-47c1-ba6a-8c94142ddd32
+:END:
+- *OBJECTIVE:*  Schedule a practice plan for daily and weekly
+- *Reference:*  [[https://share.google/aimode/J5M6f3I4eVaWJHCTC][Schedule Rotation @AI]]
+- /Delegate:/   [[id:c27d861b-9906-46d4-a5fa-582c69233a0a][Detailed Practice Schedule @Enhancement]]
